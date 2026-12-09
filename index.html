@@ -1,0 +1,74 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FreshStart | Fresher Job Finder</title>
+    <meta name="description" content="Find your first job with FreshStart. Explore fresher-friendly opportunities across India.">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <a href="#" class="logo">Fresh<span>Start.</span></a>
+        <span class="nav-label">Your career starts here</span>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="hero-content">
+                <span class="eyebrow">YOUR FIRST STEP TO SUCCESS</span>
+                <h1>Find a job.<br>Start your <span>journey.</span></h1>
+                <p>Discover opportunities made for freshers and take the first step towards your dream career.</p>
+            </div>
+
+            <div class="search-panel">
+                <div class="search-field">
+                    <label for="searchInput">Search jobs</label>
+                    <input
+                        type="text"
+                        id="searchInput"
+                        placeholder="e.g. Data Analyst, Developer"
+                    >
+                </div>
+
+                <div class="search-field">
+                    <label for="cityFilter">Select city</label>
+                    <select id="cityFilter">
+                        <option value="">All cities</option>
+                    </select>
+                </div>
+
+                <button id="clearButton" class="clear-btn">Clear filters</button>
+            </div>
+        </section>
+
+        <section class="jobs-section">
+            <div class="section-heading">
+                <div>
+                    <span class="eyebrow">EXPLORE OPPORTUNITIES</span>
+                    <h2>Latest fresher jobs</h2>
+                    <p>Opportunities to help you begin your career.</p>
+                </div>
+                <span id="jobCount" class="job-count">Loading jobs...</span>
+            </div>
+
+            <div id="loading" class="message">Loading job opportunities...</div>
+            <div id="jobList" class="job-grid"></div>
+            <div id="emptyState" class="message hidden">
+                <h3>No jobs found</h3>
+                <p>Try another job title or city.</p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <a href="#" class="logo">Fresh<span>Start.</span></a>
+        <p>Helping freshers take their first career step.</p>
+        <p class="copyright">© 2026 FreshStart. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
